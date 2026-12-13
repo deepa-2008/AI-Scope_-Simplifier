@@ -40,11 +40,11 @@ export default function History() {
               </p>
               <p style={{ fontSize: 14, marginBottom: 12 }}>
                 <span style={{ color: 'var(--green)' }}>{p.result.confirmed.length} confirmed</span>
-                {' · '}
+                {' ï¿½ '}
                 <span style={{ color: 'var(--amber)' }}>{p.result.unclear.length} unclear</span>
-                {' · '}
+                {' ï¿½ '}
                 <span style={{ color: 'var(--red)' }}>{p.result.missing.length} missing</span>
-                {' · '}
+                {' ï¿½ '}
                 Checklist {done}/{p.checklist.length}
               </p>
               <div style={{ display: 'flex', gap: 10 }}>
